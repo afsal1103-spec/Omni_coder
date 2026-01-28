@@ -1,0 +1,16 @@
+{
+  "app-id": "io.omnicode.OmniCodeIDE",
+  "runtime": "org.freedesktop.Platform",
+  "runtime-version": "23.08",
+  "sdk": "org.freedesktop.Sdk",
+  "command": "OmniCodeIDE",
+  "modules": [
+    {
+      "name": "OmniCodeIDE",
+      "buildsystem": "cmake",
+      "sources": [
+        { "type": "dir", "path": ".." }
+      ]
+    }
+  ]
+}

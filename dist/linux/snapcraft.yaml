@@ -1,0 +1,16 @@
+name: omnicodeide
+base: core22
+version: '0.1.0'
+summary: AI-enhanced IDE assistant (English-only)
+description: |
+  OmniCodeIDE provides an English-only AI assistant with IDE features,
+  including completion, refactoring, and debugging integrations.
+grade: stable
+confinement: classic
+parts:
+  omnicodeide:
+    plugin: dump
+    source: .
+apps:
+  omnicodeide:
+    command: bin/OmniCodeIDE

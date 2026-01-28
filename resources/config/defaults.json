@@ -1,0 +1,11 @@
+{
+  "appName": "OmniCodeIDE",
+  "language": "en-US",
+  "ui": {
+    "theme": "dark",
+    "accent": "cyan"
+  },
+  "assistant": {
+    "modes": ["Ask", "Builder", "Refactor", "Debug", "Review"]
+  }
+}
